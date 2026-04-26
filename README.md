@@ -8,8 +8,7 @@ This repository contains the source code for the Alkonost static website, deploy
 
 ## 🌐 Live Website
 
-**View the live site here:** [https://YOUR-USERNAME.github.io](https://YOUR-USERNAME.github.io)  
-*(Note: Replace `YOUR-USERNAME` with your actual GitHub username)*
+**View the live site here:** alkonost.github.io
 
 ---
 
